@@ -8,3 +8,5 @@ from app.api.logger import get_logger
 # Set up package-level logger
 logger = get_logger("app.api")
 logger.info("API module initialized")
+
+# testing
